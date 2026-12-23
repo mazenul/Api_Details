@@ -1,7 +1,7 @@
 [project]
 name = "api-details"
 version = "0.1.0"
-description = "Add your description here"
+description = "Small Python examples of working with REST APIs using requests"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
